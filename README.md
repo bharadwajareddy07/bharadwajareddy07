@@ -1,6 +1,6 @@
 ## Hi there 👋
 💫 About Me:
-I'm a Computer Science and Information Technology student passionate about building practical applications, exploring AI-powered solutions, and turning ideas into working products.
+I'm Sai Bharadwajareddy Vanukuri ,a Computer Science and Information Technology student passionate about building practical applications, exploring AI-powered solutions, and turning ideas into working products.
 🔭 👯 I’m looking to collaborate on Open Source Projects and Web Development<br><br>💬 Ask me about HTML, CSS, JavaScript, React, Typescript, Python, SQL <br><br>
  **Currently exploring:** Data Engineering, ETL Pipelines, Data Warehousing, and Big Data Technologies.
 

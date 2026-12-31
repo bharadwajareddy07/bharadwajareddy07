@@ -1,4 +1,4 @@
-<h1 align="center"> Hi 👋🏻, I'm Bharadwaja Reddy Vanukuri </br> 
+<h1 align="center"> Hi 👋🏻, I'm Sai Bharadwaja Reddy Vanukuri </br> 
 </h1>
 <p align="center">I love creating new things ⚡</p>
 <p align="center">Turning imagination into reality 🚀</p>
@@ -21,48 +21,12 @@
 ### <img src="https://royals-aqualab.pages.dev/logo.png" width="16px" />  RoyalsMarine
 [RoyalsMarine](https://royalsmarine.pages.dev/) is a web-based aquaculture management solution designed to monitor farm performance, feed consumption, growth metrics, and harvest activities. Provides dashboards for managing farm operations and tracking important parameters such as FCR, ABW, biomass, and mortality.
 
-### <img src="https://royals-aqua-lab.pages.dev/logo.png" width="16px" /> RoyalsAquaLab
+### <img src="https://royals-aqualab.pages.dev/logo.png" width="16px" /> RoyalsAquaLab
 [RoyalsAquaLab](https://royals-aqua-lab.pages.dev/) A lightweight web application designed for aquaculture water analysis, simplifying laboratory calculations and report generation. Allows users to enter test readings, perform automated calculations, and download structured water analysis reports in PDF format without requiring a database.
 
 ### <img src="https://surya-shivani-wedding.vsb-07.workers.dev/images/logo.jpg" width="16px" />  Wedding Invitation Webpage
 [Wedding Invitation Webpage](https://surya-shivani-wedding.vsb-07.workers.dev/) , is a personalized, responsive digital wedding invitation featuring event information, an interactive countdown, and location-aware event timing for guests across different regions. Designed to provide a seamless invitation experience for guests in India and the United States.
 
-### <img src="https://colpat.itsvg.in/logo.png" width="16px" />  ColPat : Color Palette & Design Tool
-[ColPat](https://colpat.itsvg.in) is the The ultimate Color Palette & Design Tool powered by AI 🤖 !
-
-### <img src="https://jobmatch.itsvg.in/assets/logo.png" width="16px" />  JobMatchPro : your AI Recruiter
-[JobMatchPro](https://jobmatch.itsvg.in) maximizes your job selection chances! Evaluate, enhance resumes, and level up job search with AI for dream company success.
-
-### <img src="https://github.com/user-attachments/assets/324c3160-b689-4b05-8456-1e1370068a28" width="16px" />  GaaS : Github as a Service
-[GaaS](https://www.npmjs.com/package/github-as-a-service) is an NPM package that turns any GitHub private (or public) repository into a lightweight database — with collections, key-value store, file storage, schema validation, encryption, and more.
-
-### <img src="https://ytword.itsvg.in/favicon.ico" width="16px" />  YouTube Word Counter : Discover What YouTubers Say the Most
-Discover top words & catchphrases in YouTube videos! Analyze word frequency & understand creators' content deeper. Free YouTube word counter. [Try now!](https://ytword.itsvg.in)
-
-### <img src="https://ytviral.itsvg.in/favicon.ico" width="16px" />  YTViral: Viral Spark in Every Video
-[YTViral](https://ytviral.itsvg.in) is a revolutionary platform designed to help content creators identify and capitalize on the most viral moments within their YouTube videos. Unleash the viral potential of your content and elevate your online presence with YTViral.
-
-### <img src="https://lh3.googleusercontent.com/HVFjYsnDiNiOZdgPjRqB0fdUx6-ExA0a1fVLbLo9tFJ3LiEYjv-uQUa1YwG1ZeM5zKC6wpOtpn6n3PJsDIqbKUuwBQ=s120" width="16px" />  ProScreener – Premium Stock Analysis
-[ProScreener](https://chromewebstore.google.com/detail/medanenlcinppaiahpfiogjpoeehemkh) is a premium stock analysis extension offering advanced trend, cyclical, growth, and money flow insights for smarter trading decisions.
-
-### <img src="https://pixlyze.itsvg.in/favicon.ico" width="16px" />  Pixlyze : Detect AI-generated images instantly 🚀
-[Pixlyze](https://pixlyze.itsvg.in) is a powerful tool that uncovers the truth behind every image with our powerful and advanced AI detection.
-
-### <img src="https://mernifier.itsvg.in/logo.png" width="16px" />  MERNifier: Supercharge Your Development!
-[Mernifier](https://mernifier.itsvg.in) elevates your development game. Generate test cases, squash bugs, and autocomplete efficiently. Trained on the latest data. Your go-to for MERN mastery!
-
-### <img src="https://gtce.itsvg.in/logo.png" width="16px" />  GTCE : GitHub Twitter Card Embed
-[GTCE](https://gtce.itsvg.in) is the Best Realtime Tweet embed with 60+ awesome themes. Get a Verified badge, Showcase your Tweet on Website, GitHub ReadMe or anywhere else, Download your tweets as image. **[Discontinued due to changes in Twitter API]**
-
-### <img src="https://blazeup.itsvg.in/logo.png" width="16px" /> BlazeUp
-[BlazeUp](https://blazeup.itsvg.in) provides Blazzzing fast responses directly to your inbox. Endless Integrations, Countless awesome things to do with BlazeUp.
-
-
-<p align="right">
-.. working on few more projects 😉 </p>
-
-
-## Tech Stack 💻
 #### Languages
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=for-the-badge&logo=javascript)
 ![C](https://img.shields.io/badge/c-000?style=for-the-badge&logo=c&logoColor=white)

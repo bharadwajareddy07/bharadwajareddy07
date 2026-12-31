@@ -15,8 +15,8 @@
 [Bharadwaja Reddy - Portfolio](https://my-portfolio-nine-phi-38.vercel.app/) ,
 </> and Crafted with 💛 by Bharadwaja Reddy
 
-### <img src="https://ytmp.itsvg.in/PicsArt_11-13-11.55.52.png" width="16px" />  YTMP : YouTube Music Player 
-[YTMP : YouTube Music Player](https://ytmp.itsvg.in) is the First and the Only YouTube Music Player that lets you play any youtube video as audio with tons of features such as Background play, Playlist merger, No Ads, and many more for free while saving up to 98% of your data.
+### <img src="https://gitsprint-88w.pages.dev/logo.png" width="16px" />  GitSprint : Interactive git 
+[GitSprint : Interactive Git Learning Platform](https://ytmp.itsvg.in) An interactive, browser-based learning platform designed to make Git and GitHub easier to understand through hands-on missions, visual commit graphs, merge-conflict simulations, rebase editors, and a free-form Git Playground. Features 20 interactive missions, a 10-module curriculum, and offline capabilities using IndexedDB.
 
 ### <img src="https://visitcountpro.netlify.app/logo.png" width="16px" />  Visit Count Pro
 [Visit Count Pro](https://visitcountpro.netlify.app) is More than just a Visit Counter. Best Customization, Realtime Analytics, Best No-Code Solution, Works everywhere, all for free !
@@ -68,8 +68,6 @@ Discover top words & catchphrases in YouTube videos! Analyze word frequency & un
 ![C](https://img.shields.io/badge/c-000?style=for-the-badge&logo=c&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-000?style=for-the-badge&logo=css3)
 ![HTML5](https://img.shields.io/badge/-HTML5-000?style=for-the-badge&logo=html5)
-![Markdown](https://img.shields.io/badge/-Markdown-000?style=for-the-badge&logo=markdown)
-![Lua](https://img.shields.io/badge/-Lua-000?style=for-the-badge&logo=lua)
 
 #### JS Framework/Library
 ![Next JS](https://img.shields.io/badge/-NextJS-000?style=for-the-badge&logo=next.js)

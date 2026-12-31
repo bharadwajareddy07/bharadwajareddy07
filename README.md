@@ -1,7 +1,8 @@
 ## Hi there 👋
 💫 About Me:
 I'm a Computer Science and Information Technology student passionate about building practical applications, exploring AI-powered solutions, and turning ideas into working products.
-🔭 👯 I’m looking to collaborate on Open Source Projects and Web Development<br><br>🤝 I’m looking for help with Full Stack Development and Open Source Contributions<br><br>🌱 I’m currently learning Data Engineering, SQL, Python, and Data Pipelines.<br><br>💬 Ask me about C Programming, HTML, CSS, JavaScript, and Git<br><br> 
+🔭 👯 I’m looking to collaborate on Open Source Projects and Web Development<br><br>🌱 I’m currently learning Data Engineering, SQL, Python, and Data Pipelines.<br><br>💬 Ask me about HTML, CSS, JavaScript, React, Python, SQL <br><br>
+ **Currently exploring:** Data Engineering, ETL Pipelines, Data Warehousing, and Big Data Technologies.
 
 
 ## 🌐 Socials:

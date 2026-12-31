@@ -18,14 +18,14 @@
 ### <img src="https://gitsprint-88w.pages.dev/logo.png" width="16px" />  GitSprint : Interactive git 
 [GitSprint : Interactive Git Learning Platform](https://ytmp.itsvg.in) An interactive, browser-based learning platform designed to make Git and GitHub easier to understand through hands-on missions, visual commit graphs, merge-conflict simulations, rebase editors, and a free-form Git Playground. Features 20 interactive missions, a 10-module curriculum, and offline capabilities using IndexedDB.
 
-### <img src="https://visitcountpro.netlify.app/logo.png" width="16px" />  Visit Count Pro
-[Visit Count Pro](https://visitcountpro.netlify.app) is More than just a Visit Counter. Best Customization, Realtime Analytics, Best No-Code Solution, Works everywhere, all for free !
+### <img src="https://royals-aqua-lab.pages.dev/logo.png" width="16px" />  RoyalsMarine
+[RoyalsMarine](https://royalsmarine.pages.dev/) is a web-based aquaculture management solution designed to monitor farm performance, feed consumption, growth metrics, and harvest activities. Provides dashboards for managing farm operations and tracking important parameters such as FCR, ABW, biomass, and mortality.
 
-### <img src="https://gprm.itsvg.in/logo.png" width="16px" />  GPRM : GitHub Profile ReadMe Maker
-[GPRM](https://gprm.itsvg.in) is the Best Profile Generator, Create your perfect GitHub Profile ReadMe in the best possible way. Lots of features and tools included, all for free !
+### <img src="https://royals-aqua-lab.pages.dev/logo.png" width="16px" /> RoyalsAquaLab
+[RoyalsAquaLab](https://royals-aqua-lab.pages.dev/) A lightweight web application designed for aquaculture water analysis, simplifying laboratory calculations and report generation. Allows users to enter test readings, perform automated calculations, and download structured water analysis reports in PDF format without requiring a database.
 
-### <img src="https://cmt.itsvg.in/logo.png" width="16px" />  Capture my Tweet
-Presenting [Capture my Tweet](https://cmt.itsvg.in) , Turn your tweets into wonderful images and post them anywhere! Tons of Features and Customisations, all for free !
+### <img src="https://surya-shivani-wedding.vsb-07.workers.dev/images/logo.jpg" width="16px" />  Wedding Invitation Webpage
+[Wedding Invitation Webpage](https://surya-shivani-wedding.vsb-07.workers.dev/) , is a personalized, responsive digital wedding invitation featuring event information, an interactive countdown, and location-aware event timing for guests across different regions. Designed to provide a seamless invitation experience for guests in India and the United States.
 
 ### <img src="https://colpat.itsvg.in/logo.png" width="16px" />  ColPat : Color Palette & Design Tool
 [ColPat](https://colpat.itsvg.in) is the The ultimate Color Palette & Design Tool powered by AI 🤖 !

@@ -12,7 +12,7 @@
 
 
 ### <img src="https://my-portfolio-nine-phi-38.vercel.app/profile.jpg" width="16px" />  Portfolio 
-[Vishwa Gaurav - Portfolio](https://my-portfolio-nine-phi-38.vercel.app/) ,
+[Bharadwaja Reddy - Portfolio](https://my-portfolio-nine-phi-38.vercel.app/) ,
 </> and Crafted with 💛 by Bharadwaja Reddy
 
 ### <img src="https://ytmp.itsvg.in/PicsArt_11-13-11.55.52.png" width="16px" />  YTMP : YouTube Music Player 

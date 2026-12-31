@@ -52,7 +52,7 @@
 ![Vercel](https://img.shields.io/badge/-Vercel-000?style=for-the-badge&logo=vercel)
 ![GitHub Pages](https://img.shields.io/badge/-GitHub%20Pages-000?style=for-the-badge&logo=github)
 ![Netlify](https://img.shields.io/badge/-Netlify-000?style=for-the-badge&logo=netlify)
-![CloudFlare](https://share.google/FF2TEVomCJuoqaHvd)
+![CloudFlare](https://cdn.iconscout.com/icon/free/png-256/free-cloudflare-logo-icon-svg-download-png-2285038.png)
 #### Package Manager
 ![NPM](https://img.shields.io/badge/-NPM-000?style=for-the-badge&logo=npm)
 

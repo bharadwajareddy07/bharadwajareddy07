@@ -72,13 +72,10 @@
 ![](https://streak-stats.demolab.com/?user=bharadwajareddy07&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=bharadwajareddy07&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bharadwajareddy07&theme=radical&no-frame=true&no-bg=false&margin-w=4)
 
-### ✍️ Random Dev Quote
+### Latest Tweet 🐦  
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-## Latest Tweet 🐦  
 [![](https://gtce.itsvg.in/api?username=VishwaGauravIn&theme=jolly&response=false)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
 
 ### Thanks for Visiting my GitHub Profile!

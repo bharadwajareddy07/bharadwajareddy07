@@ -1,4 +1,5 @@
 <h1 align="center"> Hi 👋🏻, I'm Sai Bharadwaja Reddy Vanukuri </br> 
+  I’m looking for help with  <br>Scaling Projects, Backend Architecture & Open Source Contributions  <br><br>-> 
 </h1>
 <p align="center">I love creating new things ⚡</p>
 <p align="center">Turning imagination into reality 🚀</p>
@@ -15,7 +16,7 @@
 [Bharadwaja Reddy - Portfolio](https://my-portfolio-nine-phi-38.vercel.app/) ,
 </> and Crafted with 💛 by Bharadwaja Reddy
 
-### <img src="https://gitsprint-88w.pages.dev/logo.png" width="16px" />  GitSprint : Interactive git 
+### <img src="https://gitsprint-88w.pages.dev/logo.png" width="16px" />  GitSprint : Interactive Git Learing Platform
 [GitSprint : Interactive Git Learning Platform](https://ytmp.itsvg.in) An interactive, browser-based learning platform designed to make Git and GitHub easier to understand through hands-on missions, visual commit graphs, merge-conflict simulations, rebase editors, and a free-form Git Playground. Features 20 interactive missions, a 10-module curriculum, and offline capabilities using IndexedDB.
 
 ### <img src="https://royals-aqualab.pages.dev/logo.png" width="16px" />  RoyalsMarine

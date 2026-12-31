@@ -1,6 +1,6 @@
 <h1 align="center"> Hi 👋🏻, I'm Sai Bharadwaja Reddy Vanukuri </br>  
 </h1>
-<p align="center">I’m looking for help with  <br>Scaling Projects, Backend Architecture & Open Source Contributions  <br><br>
+<p align="center">I’m looking for help with  <br>Scaling Projects, Backend Architecture & Open Source Contributions  <br>
 <p align="center">I love creating new things ⚡</p>
 <p align="center">Turning imagination into reality 🚀</p>
 <p align="center">

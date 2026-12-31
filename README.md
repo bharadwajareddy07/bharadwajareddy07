@@ -18,7 +18,7 @@
 ### <img src="https://gitsprint-88w.pages.dev/logo.png" width="16px" />  GitSprint : Interactive git 
 [GitSprint : Interactive Git Learning Platform](https://ytmp.itsvg.in) An interactive, browser-based learning platform designed to make Git and GitHub easier to understand through hands-on missions, visual commit graphs, merge-conflict simulations, rebase editors, and a free-form Git Playground. Features 20 interactive missions, a 10-module curriculum, and offline capabilities using IndexedDB.
 
-### <img src="https://royals-aqua-lab.pages.dev/logo.png" width="16px" />  RoyalsMarine
+### <img src="https://royals-aqualab.pages.dev/logo.png" width="16px" />  RoyalsMarine
 [RoyalsMarine](https://royalsmarine.pages.dev/) is a web-based aquaculture management solution designed to monitor farm performance, feed consumption, growth metrics, and harvest activities. Provides dashboards for managing farm operations and tracking important parameters such as FCR, ABW, biomass, and mortality.
 
 ### <img src="https://royals-aqua-lab.pages.dev/logo.png" width="16px" /> RoyalsAquaLab

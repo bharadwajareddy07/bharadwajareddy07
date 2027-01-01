@@ -83,7 +83,6 @@
 [![](https://gtce.itsvg.in/api?username=VishwaGauravIn&theme=jolly&response=false)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
 
 ### Thanks for Visiting my GitHub Profile!
-
 ---
 <picture>
   <source

@@ -28,6 +28,9 @@
 ### <img src="https://surya-shivani-wedding.vsb-07.workers.dev/images/logo.jpg" width="16px" />  Wedding Invitation Webpage
 [Wedding Invitation Webpage](https://surya-shivani-wedding.vsb-07.workers.dev/) , is a personalized, responsive digital wedding invitation featuring event information, an interactive countdown, and location-aware event timing for guests across different regions. Designed to provide a seamless invitation experience for guests in India and the United States.
 
+### <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpjLoYQ8DICugqPDYUkU9HmUevNrYRq5662h2qL3RkA&s=10" width="16px" /> GitHub Contribution Grid Snake
+[GitHub Contribution Snake](github-contribution-grid-snake-dark.svg) , An animated visualization of my GitHub contribution activity, generated using SVG and automated with GitHub Action.
+
 #### Languages
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=for-the-badge&logo=javascript)
 ![C](https://img.shields.io/badge/c-000?style=for-the-badge&logo=c&logoColor=white)

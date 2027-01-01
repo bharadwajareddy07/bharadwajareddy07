@@ -82,7 +82,18 @@
 ### Thanks for Visiting my GitHub Profile!
 
 ---
-<p align="center">
-<img src="https://github.com/VishwaGauravIn/VishwaGauravIn/blob/output/github-contribution-grid-snake-dark.svg">
-</p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/bharadwajareddy07/GIt-Contribution-grid-Snake/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/bharadwajareddy07/GIt-Contribution-grid-Snake/output/github-contribution-grid-snake-light.svg"
+  />
+  <img
+    alt="Contribution grid snake animation"
+    src="https://raw.githubusercontent.com/bharadwajareddy07/GIt-Contribution-grid-Snake/output/github-contribution-grid-snake-dark.svg"
+  />
+</picture>
 
